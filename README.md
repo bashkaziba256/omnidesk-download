@@ -2,9 +2,9 @@
 
 Software for restaurants and cafes: selling, tables, kitchen, stock, staff and reports, on one Windows computer or up to four joined by network cable. It works without internet.
 
-### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/releases/latest/download/OmniDesk-Cafe-Setup.exe)
+### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.9.0, about 108 MB. Needs 64-bit Windows 10 or 11.
+Version 1.9.1, about 97 MB. Needs 64-bit Windows 10 or 11.
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
