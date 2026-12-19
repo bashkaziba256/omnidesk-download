@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.18.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.19.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -20,6 +20,8 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - Cash, mobile money and card, and bills paid in parts
 - Kitchen tickets, bookings and food cost
 - Main store and kitchen stock: the kitchen orders, the store gives
+- The cashier asks the kitchen for snacks, cake slices and pastries by pieces, and receives them
+- Close the shift by counting notes and coins, print the full report, and charge a shortage to the cashier
 - Menu and stock from Excel, in and out
 - Staff roles with a PIN for each person, work schedule and payroll
 - Waiters take table orders on their phones over the cafe Wi-Fi. The phone rings when food is ready, also with the screen off
@@ -41,6 +43,8 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 ![Stock](pictures/stock.png)
 
 ![Reports](pictures/reports.png)
+
+![Closing a shift](pictures/shift.png)
 
 ![Waiter app](pictures/waiter.png)
 
