@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.9.1, about 97 MB. Needs 64-bit Windows 10 or 11.
+Version 1.13.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
@@ -17,7 +17,9 @@ Version 1.9.1, about 97 MB. Needs 64-bit Windows 10 or 11.
 - Kitchen tickets, bookings and food cost
 - Main store and kitchen stock: the kitchen orders, the store gives
 - Menu and stock from Excel, in and out
-- Staff roles with a PIN for each person
+- Staff roles with a PIN for each person, work schedule and payroll
+- The kitchen sees only food orders, the bar sees only bar orders
+- Automation: reports, messages and reminders by themselves
 - Daily report and 20 more: 80 mm printer, A4 PDF or Excel
 - Works out tax for Uganda, Kenya and Somalia. It does not send receipts to URA or KRA yet
 - A backup every day
