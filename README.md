@@ -4,9 +4,13 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.13.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.16.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
-**Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
+### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
+
+OmniDesk Waiter 1.2.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.16.0 on the main computer.
+
+**Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers and 10 waiter phones can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
 ![Dashboard](pictures/dashboard.png)
 
@@ -18,6 +22,9 @@ Version 1.13.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 - Main store and kitchen stock: the kitchen orders, the store gives
 - Menu and stock from Excel, in and out
 - Staff roles with a PIN for each person, work schedule and payroll
+- Waiters take table orders on their phones over the cafe Wi-Fi. The phone rings when food is ready, also with the screen off
+- Bills on 80 mm and 58 mm paper, also on a small Bluetooth printer from the phone
+- A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
 - Automation: reports, messages and reminders by themselves
 - Daily report and 20 more: 80 mm printer, A4 PDF or Excel
@@ -30,6 +37,8 @@ Version 1.13.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ![Stock](pictures/stock.png)
 
+![Waiter app](pictures/waiter.png)
+
 ## How to install
 
 1. Press **Download for Windows** and open the file.
@@ -38,6 +47,13 @@ Version 1.13.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 4. To try it first, choose the practice data.
 
 To update, open Settings and press **Check for updates**. Your data is kept.
+
+## How to connect a waiter's phone
+
+1. On the main computer open Settings and press **Let computers and waiter phones connect**, then **Connect a phone**. This needs a licence.
+2. Put the phone on the same Wi-Fi. Download the waiter app on it, open the file and allow the install. Android asks because the app does not come from the Play Store.
+3. Open the app and type the code from the computer.
+4. Choose your name, type your PIN, and allow the alerts.
 
 ## How to buy
 
