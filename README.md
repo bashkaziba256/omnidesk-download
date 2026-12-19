@@ -4,11 +4,11 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.16.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.18.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
-OmniDesk Waiter 1.2.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.16.0 on the main computer.
+OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.18.0 on the main computer.
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers and 10 waiter phones can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
@@ -16,18 +16,21 @@ OmniDesk Waiter 1.2.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 
 ## What it does
 
-- Sell by category, for tables or takeaway
+- Sell by category, for tables, takeaway or delivery
 - Cash, mobile money and card, and bills paid in parts
 - Kitchen tickets, bookings and food cost
 - Main store and kitchen stock: the kitchen orders, the store gives
 - Menu and stock from Excel, in and out
 - Staff roles with a PIN for each person, work schedule and payroll
 - Waiters take table orders on their phones over the cafe Wi-Fi. The phone rings when food is ready, also with the screen off
-- Bills on 80 mm and 58 mm paper, also on a small Bluetooth printer from the phone
+- Bills on 80 mm and 58 mm paper, also from the phone's own built-in printer or a Bluetooth printer
+- A barcode on every bill: scan it and the table opens
+- Food that was sent can be cancelled only with the manager's PIN
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
 - Automation: reports, messages and reminders by themselves
-- Daily report and 20 more: 80 mm printer, A4 PDF or Excel
+- 29 reports, from the Z-report to stock variance and attendance: 80 mm printer, A4 PDF or Excel
+- Cleaning checklist, pest control and equipment records
 - Works out tax for Uganda, Kenya and Somalia. It does not send receipts to URA or KRA yet
 - A backup every day
 
@@ -36,6 +39,8 @@ OmniDesk Waiter 1.2.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 ![Tables](pictures/tables.png)
 
 ![Stock](pictures/stock.png)
+
+![Reports](pictures/reports.png)
 
 ![Waiter app](pictures/waiter.png)
 
@@ -46,11 +51,11 @@ OmniDesk Waiter 1.2.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 3. Press **Install**, then open OmniDesk Cafe from the desktop.
 4. To try it first, choose the practice data.
 
-To update, open Settings and press **Check for updates**. Your data is kept.
+To update, open Settings, then **Licence and updates**, and press **Check for updates**. Your data is kept.
 
 ## How to connect a waiter's phone
 
-1. On the main computer open Settings and press **Let computers and waiter phones connect**, then **Connect a phone**. This needs a licence.
+1. On the main computer open Settings, then **Computers and phones**, and press **Let computers and waiter phones connect**, then **Connect a phone**. This needs a licence.
 2. Put the phone on the same Wi-Fi. Download the waiter app on it, open the file and allow the install. Android asks because the app does not come from the Play Store.
 3. Open the app and type the code from the computer.
 4. Choose your name, type your PIN, and allow the alerts.
