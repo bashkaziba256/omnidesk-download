@@ -1,6 +1,13 @@
 {
- "v": "1.22.0",
- "size": 97614031,
- "sha256": "46570e978a17756c2197f859729add200f5bbddee4ca54d2321939cd7a24a5c0",
- "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/dc2e636b9393e7744b013e1205a2ddedffcd59ce/OmniDesk-Cafe-Setup.exe"
+ "v": "1.23.0",
+ "size": 97632352,
+ "sha256": "cdea4e8fc1e3df74eb7b81096d9ce20e22a196cee35178c932c31578d26ebb97",
+ "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/186e60101a39b697a3f05e8dd0cf150c20f3f696/OmniDesk-Cafe-Setup.exe",
+ "apk": {
+  "v": "1.5.0",
+  "code": 6,
+  "size": 316608,
+  "sha256": "632866672112b190ab2b24b5b17acb71477ec6cc7e1c265359f7336070b6fc53",
+  "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/186e60101a39b697a3f05e8dd0cf150c20f3f696/OmniDesk-Waiter.apk"
+ }
 }

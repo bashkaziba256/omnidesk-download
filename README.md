@@ -4,11 +4,11 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.22.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.23.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
-OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.18.0 on the main computer.
+OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.23.0 on the main computer. The app tells you when a new version is ready.
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers and 10 waiter phones can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
@@ -16,19 +16,20 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 
 ## What it does
 
-- Sell by category, for tables, takeaway or delivery
+- Sell by category, for tables, takeaway, walk-in customers or delivery
 - Cash, mobile money and card, and bills paid in parts
 - Kitchen tickets, bookings and food cost
-- Main store and kitchen stock: the kitchen orders, the store gives
+- Main store and kitchen stock: the kitchen orders, the store gives, or sends without an order
 - The cashier asks the kitchen for snacks, cake slices and pastries by pieces, and receives them
 - Settle all open tables with cash and print their bills from one page
 - Close the shift by counting notes and coins, print the full report, and charge a shortage to the cashier
-- Kitchen accountability: how much was marinated or cooked, for which dish, how many portions, and what is missing, before the kitchen can order again
+- Production plan: how much was marinated or cooked, for which dish, how many portions, and what is missing, before the kitchen can order again
 - Menu and stock from Excel, in and out
 - Staff roles with a PIN for each person, work schedule and payroll
-- Waiters take table orders on their phones over the cafe Wi-Fi. The phone rings when food is ready, also with the screen off
+- Waiters take orders on their phones over the cafe Wi-Fi: dining, takeaway, walk-in, delivery and bookings. The phone rings when food is ready, also with the screen off
 - Bills on 80 mm and 58 mm paper, also from the phone's own built-in printer or a Bluetooth printer
-- A barcode on every bill: scan it and the table opens
+- A barcode on every bill: scan it and the table opens. Scan the barcode on a packet to sell it
+- Your own logo and your mobile money merchant and till numbers on every receipt
 - Food that was sent can be cancelled only with the manager's PIN
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
