@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.20.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.22.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -23,6 +23,7 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - The cashier asks the kitchen for snacks, cake slices and pastries by pieces, and receives them
 - Settle all open tables with cash and print their bills from one page
 - Close the shift by counting notes and coins, print the full report, and charge a shortage to the cashier
+- Kitchen accountability: how much was marinated or cooked, for which dish, how many portions, and what is missing, before the kitchen can order again
 - Menu and stock from Excel, in and out
 - Staff roles with a PIN for each person, work schedule and payroll
 - Waiters take table orders on their phones over the cafe Wi-Fi. The phone rings when food is ready, also with the screen off
@@ -32,7 +33,7 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
 - Automation: reports, messages and reminders by themselves
-- 29 reports, from the Z-report to stock variance and attendance: 80 mm printer, A4 PDF or Excel
+- 30 reports, from the Z-report to stock variance and attendance: 80 mm printer, A4 PDF or Excel
 - Cleaning checklist, pest control and equipment records
 - Works out tax for Uganda, Kenya and Somalia. It does not send receipts to URA or KRA yet
 - A backup every day
@@ -46,6 +47,8 @@ OmniDesk Waiter 1.4.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 ![Reports](pictures/reports.png)
 
 ![Kitchen](pictures/kitchen.png)
+
+![Kitchen accountability](pictures/accountability.png)
 
 ![Closing a shift](pictures/shift.png)
 
