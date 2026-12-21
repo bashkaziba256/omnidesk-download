@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.23.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.24.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -21,7 +21,7 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - Kitchen tickets, bookings and food cost
 - Main store and kitchen stock: the kitchen orders, the store gives, or sends without an order
 - The cashier asks the kitchen for snacks, cake slices and pastries by pieces, and receives them
-- Settle all open tables with cash and print their bills from one page
+- Running tables move to the next shift when the cashier closes
 - Close the shift by counting notes and coins, print the full report, and charge a shortage to the cashier
 - Production plan: how much was marinated or cooked, for which dish, how many portions, and what is missing, before the kitchen can order again
 - Menu and stock from Excel, in and out
@@ -30,6 +30,8 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - Bills on 80 mm and 58 mm paper, also from the phone's own built-in printer or a Bluetooth printer
 - A barcode on every bill: scan it and the table opens. Scan the barcode on a packet to sell it
 - Your own logo and your mobile money merchant and till numbers on every receipt
+- Customer accounts with credit limits, and a statement to print or save as PDF
+- A keyboard button for touch screens
 - Food that was sent can be cancelled only with the manager's PIN
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
