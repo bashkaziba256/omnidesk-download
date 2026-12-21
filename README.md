@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.24.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.25.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -32,6 +32,7 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - Your own logo and your mobile money merchant and till numbers on every receipt
 - Customer accounts with credit limits, and a statement to print or save as PDF
 - A keyboard button for touch screens
+- Online orders: customers order in your cafe's app; orders ring at the cafe, you accept, and they print in the kitchen
 - Food that was sent can be cancelled only with the manager's PIN
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
