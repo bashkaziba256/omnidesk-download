@@ -4,11 +4,17 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.26.0, about 99 MB. Needs 64-bit Windows 10 or 11.
+Version 1.27.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
 OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Cafe 1.23.0 on the main computer. The app tells you when a new version is ready.
+
+### [⬇ Download OmniDesk Money for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Money.apk)
+
+OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MTN or Airtel line: each payment message goes to OmniDesk, and the cashier chooses it there. Needs Android 7 or newer and OmniDesk Cafe 1.27.0.
+
+### [▶ Watch the 1-minute demo video](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-demo.mp4)
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers and 10 waiter phones can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
@@ -32,15 +38,17 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 - Your own logo and your mobile money merchant and till numbers on every receipt
 - Customer accounts with credit limits, and a statement to print or save as PDF
 - A keyboard button for touch screens
-- Online orders: customers order in your cafe's app; orders ring at the cafe, you accept, and they print in the kitchen
+- MTN MoMo and Airtel Money payments come in by themselves from the OmniDesk Money app. One transaction ID can be used on one bill only
 - Food that was sent can be cancelled only with the manager's PIN
 - A bell and a voice in the kitchen when an order comes
 - The kitchen sees only food orders, the bar sees only bar orders
 - Automation: reports, messages and reminders by themselves
 - 30 reports, from the Z-report to stock variance and attendance: 80 mm printer, A4 PDF or Excel
 - Cleaning checklist, pest control and equipment records
-- Works out tax for Uganda, Kenya and Somalia. It does not send receipts to URA or KRA yet
-- A backup every day
+- Works out tax for Uganda, Kenya and Somalia
+- URA EFRIS e-receipts for VAT-registered cafes: FDN, verification code and QR code on every receipt, and credit notes for refunds
+- A backup every day, also in your Google Drive
+- Today's report in your Google Drive every 30 minutes, to open on your phone, and one report of all your branches
 
 ![Sell](pictures/sell.png)
 
