@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.28.2, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.29.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -34,7 +34,7 @@ OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MT
 - An admin, and staff roles with a PIN for each person: each screen hidden, see only, or use
 - Two work schedules, the kitchen team and the rest of the team
 - Payroll with allowances, overtime, days not worked and local service tax, and a full payroll register
-- Accounts: every sale, expense, delivery, wage and shift goes into the books by itself. Profit and loss, balance sheet, trial balance and a ledger for each account
+- QuickBooks Desktop (Enterprise, Premier or Pro): the totals of each day go into QuickBooks, through the QuickBooks Web Connector or as a file. This replaces the Accounts page of 1.28
 - Waiters take orders on their phones over the cafe Wi-Fi: dining, takeaway, walk-in, delivery and bookings. The phone rings when food is ready, also with the screen off
 - Bills on 80 mm and 58 mm paper, also from the phone's own built-in printer or a Bluetooth printer
 - A barcode on every bill: scan it and the table opens. Scan the barcode on a packet to sell it
