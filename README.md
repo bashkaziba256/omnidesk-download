@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.27.0, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.28.0, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
@@ -12,7 +12,7 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 
 ### [⬇ Download OmniDesk Money for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Money.apk)
 
-OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MTN or Airtel line: each payment message goes to OmniDesk, and the cashier chooses it there. Needs Android 7 or newer and OmniDesk Cafe 1.27.0.
+OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MTN or Airtel line: each payment message goes to OmniDesk, and the cashier chooses it there. Needs Android 7 or newer and OmniDesk Cafe 1.27.0 or newer.
 
 ### [▶ Watch the 1-minute demo video](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-demo.mp4)
 
@@ -28,10 +28,13 @@ OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MT
 - Main store and kitchen stock: the kitchen orders, the store gives, or sends without an order
 - The cashier asks the kitchen for snacks, cake slices and pastries by pieces, and receives them
 - Running tables move to the next shift when the cashier closes
-- Close the shift by counting notes and coins, print the full report, and charge a shortage to the cashier
+- Close the shift by counting notes and coins: float plus sales, less each mobile money, credit and card payment, gives the cash. Print the report and charge a shortage to the cashier
 - Production plan: how much was marinated or cooked, for which dish, how many portions, and what is missing, before the kitchen can order again
 - Menu and stock from Excel, in and out
-- Staff roles with a PIN for each person, work schedule and payroll
+- An admin, and staff roles with a PIN for each person: each screen hidden, see only, or use
+- Two work schedules, the kitchen team and the rest of the team
+- Payroll with allowances, overtime, days not worked and local service tax, and a full payroll register
+- Accounts: every sale, expense, delivery, wage and shift goes into the books by itself. Profit and loss, balance sheet, trial balance and a ledger for each account
 - Waiters take orders on their phones over the cafe Wi-Fi: dining, takeaway, walk-in, delivery and bookings. The phone rings when food is ready, also with the screen off
 - Bills on 80 mm and 58 mm paper, also from the phone's own built-in printer or a Bluetooth printer
 - A barcode on every bill: scan it and the table opens. Scan the barcode on a packet to sell it
