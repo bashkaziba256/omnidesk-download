@@ -4,7 +4,7 @@ Software for restaurants and cafes: selling, tables, kitchen, stock, staff and r
 
 ### [⬇ Download for Windows](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-Setup.exe)
 
-Version 1.29.2, about 98 MB. Needs 64-bit Windows 10 or 11.
+Version 1.29.3, about 98 MB. Needs 64-bit Windows 10 or 11.
 
 ### [⬇ Download the waiter app for Android](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Waiter.apk)
 
