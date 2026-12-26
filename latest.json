@@ -1,8 +1,8 @@
 {
- "v": "1.29.3",
- "size": 97728465,
- "sha256": "7c5320929405cb202282821b7437fdf55750ac442d34b5fc8e8bdc9da132fc98",
- "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/ef72adba0a4e4d2a9bd5463a00c480fba1cc341a/OmniDesk-Cafe-Setup.exe",
+ "v": "1.30.0",
+ "size": 97673567,
+ "sha256": "118994c505385705046857778677983ec3752710b77ae279ceaa689e81a5faeb",
+ "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/687b10d657da4b4a6ab9b0444dcc4fd6369a6210/OmniDesk-Cafe-Setup.exe",
  "apk": {
   "v": "1.5.0",
   "code": 6,
@@ -11,10 +11,10 @@
   "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/186e60101a39b697a3f05e8dd0cf150c20f3f696/OmniDesk-Waiter.apk"
  },
  "money": {
-  "v": "1.0.0",
-  "code": 1,
+  "v": "1.1.0",
+  "code": 2,
   "size": 49773,
-  "sha256": "7122964a4f082876b7ada7b19f4275b8b50731c3d9b63b6e42df72f4d7f23fe4",
-  "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/deccda3e1c4a324a0cc4ef743793c78beef8a8a2/OmniDesk-Money.apk"
+  "sha256": "8167c17fdd635db93673decff8cbe0b1c6f66e242630f9b07e472cee5a83c278",
+  "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/687b10d657da4b4a6ab9b0444dcc4fd6369a6210/OmniDesk-Money.apk"
  }
 }
