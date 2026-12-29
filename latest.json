@@ -1,8 +1,8 @@
 {
- "v": "1.33.1",
- "size": 97668295,
- "sha256": "0368107d3a15b86a99c75cbbc22ed162fe4a1e5140edadded1ee0c064e761cbe",
- "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/e00a83889f2049460ac39c709236ee55b1f91309/OmniDesk-Cafe-Setup.exe",
+ "v": "1.33.2",
+ "size": 97685773,
+ "sha256": "3d4230b519d5c6fb39e68679f72f415b4d778b4378c3aeb147ed84b6bce9a270",
+ "url": "https://raw.githubusercontent.com/bashkaziba256/omnidesk-download/9b59e2e630ffd981783f1475284cd30e0fd1deef/OmniDesk-Cafe-Setup.exe",
  "apk": {
   "v": "1.5.0",
   "code": 6,
