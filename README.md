@@ -14,7 +14,7 @@ OmniDesk Waiter 1.5.0, less than 1 MB. Needs Android 7 or newer, and OmniDesk Ca
 
 OmniDesk Money 1.0.0, less than 1 MB. Install it on the phone with the cafe's MTN or Airtel line: each payment message goes to OmniDesk, and the cashier chooses it there. Needs Android 7 or newer and OmniDesk Cafe 1.27.0 or newer.
 
-### [▶ Watch the 1-minute demo video](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-demo.mp4)
+### [▶ Watch the 5-minute demo video: the computer and the waiter phone](https://github.com/bashkaziba256/omnidesk-download/raw/main/OmniDesk-Cafe-demo.mp4)
 
 **Free for 14 days. Then pay once.** One licence is for one main computer, and 3 other computers and 10 waiter phones can connect to it. To buy a licence, WhatsApp [+256 740 339 392](https://wa.me/256740339392).
 
